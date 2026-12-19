@@ -50,7 +50,7 @@ If both commands display a Java version, you are ready to continue.
 
 Open Terminal or Command Prompt and run:
 
-    git clone https://github.com/vidhipatel2327/java-student-grade-manager.git
+    git clone https://github.com/harnishpatelweb/java-student-grade-manager.git
 
 This downloads the project to your computer.
 
